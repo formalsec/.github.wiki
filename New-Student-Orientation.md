@@ -4,10 +4,10 @@ Guide to help onboarding new students
 
 1. **Always start from an issue.** Every task (e.g., fixing a bug, updating a dependency, adding a feature) should have a corresponding GitHub issue. Create one if it doesn’t exist.
 
-2. **Use consistent branch names:** using the format: `<your-name>/<issue-number>`. 
+2. **Use consistent branch names:** using the format: `<your-name>/issue-<issue-number>`. 
 
 ```bash
-git switch -c filipe/42
+git switch -c filipe/issue-42
 ```
 
 3. **Commit clearly:** Reference the issue number in your commit message.
