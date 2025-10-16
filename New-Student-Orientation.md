@@ -16,7 +16,7 @@ git switch -c joao/update-readme
 git switch -c jose/add-section6
 ```
 
-3. **Commit clearly:** Reference the issue number in your commit message.
+3. **Commit clearly:** When you can reference the issue number in your commit message.
 
 ```bash
 git commit -m "Bump smtml 0.7.0 -> 0.8.0 (#42)"
