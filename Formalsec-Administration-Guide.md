@@ -1,3 +1,0 @@
-- Source for https://formalsec.github.io: https://github.com/formalsec/formalsec.github.io
-- Public profile: https://github.com/formalsec/.github
-- Members only profile: https://github.com/formalsec/.github-private
